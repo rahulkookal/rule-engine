@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {
+      "type": "AMOUNT",
+      "threshold": 1000
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "rules": [
+    {
+      "type": "VELOCITY",
+      "max_velocity": 5,
+      "score": 40
+    }
+  ]
+}
